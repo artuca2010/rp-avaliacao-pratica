@@ -3,9 +3,45 @@ body {
     margin: 0;
 }
 
+/*---------------//------- Header --------//--- */
+
 #NavBar {
+    display: flex;
     background-color: #102A43;
     height: 80px;
     width: 100%;
-    justify-content: center;
+    justify-content: start;
+    margin: 0;
+    align-items: center;
+}
+
+#NavTitle {
+    color: white;
+    font-size: 32;
+    font-weight: bold;
+    align-items: center;
+    font-family: sans-serif;
+    margin: 0;
+    margin-left: 32px;
+}
+
+#LinkDiv {
+    display: flex;
+    height: 100%;
+    width: 33rem;
+    margin-left: 800px;
+    align-items: center;
+}
+
+.Links {
+    display: flex;
+    color: white;
+    font-weight: 24px;
+    font-family: sans-serif;
+    padding: 20px;
+    text-decoration: none;
+}
+
+.Links:hover{
+    color: #F5A623;
 }
