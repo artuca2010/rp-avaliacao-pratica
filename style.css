@@ -1,0 +1,11 @@
+body {
+    background-color: white;
+    margin: 0;
+}
+
+#NavBar {
+    background-color: #102A43;
+    height: 80px;
+    width: 100%;
+    justify-content: center;
+}
