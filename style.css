@@ -3,7 +3,7 @@ body {
     margin: 0;
 }
 
-/*---------------//------- Header --------//--- */
+/*---------------//------- Header -----------------//--------//--- */
 
 #NavBar {
     display: flex;
@@ -44,4 +44,44 @@ body {
 
 .Links:hover{
     color: #F5A623;
+}
+
+/* Mains --- (Sessões) --------------------------///----------------------/--- */
+
+#LandingSection {
+    display: flex;
+    background-color: #163A5F;
+    min-height: 350px;
+    max-height: 900px;
+    flex-direction: column;
+    justify-content: start;
+}
+
+#LandingUpTitle {
+    display: flex;
+    color: #F5A623;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-left: 7%;
+}
+
+#LandingMainTitle {
+    color: white;
+    font-size: 40px;
+    font-weight: bold;
+    align-items: center;
+    font-family: sans-serif;
+    max-width: 750px;
+    margin-left: 7%;
+}
+
+/* isso aqui vai ser usado no texto discritivo ta Main e também no texto da data/Horario/local */
+.LandingSubtitles {
+    display: flex;
+    color: #E2E8F0;
+    font-size: 16px;
+    max-width: 700px;
+    margin-left: 7%;
+    padding: 15px;
 }
