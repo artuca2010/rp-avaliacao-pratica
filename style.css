@@ -81,7 +81,62 @@ body {
     display: flex;
     color: #E2E8F0;
     font-size: 16px;
+    font-family: sans-serif;
     max-width: 700px;
     margin-left: 7%;
     padding: 15px;
 }
+
+/* Event Info */
+#IT_Div {
+    display: flex;
+    margin-left: 0%;
+    height: 2rem;
+    width: 100rem;
+    flex-direction: row;
+    align-items: center;
+}
+
+#DI_Div {
+    display: flex;
+    margin-left: 0%;
+    height: 2rem;
+    width: 45rem;
+    flex-direction: row;
+    align-items: center;
+}
+
+#TimeAdjust {
+    display: flex;
+    margin-left: -5px;
+}
+
+.InfoTitle {
+    display: flex;
+    color: #F5A623;
+    font-size: 20px;
+    font-family: sans-serif;
+    font-weight: bold;
+    margin-left: 7%;
+}
+
+#JoinButton {
+    display: flex;
+    background-color: #F5A623;
+    color: #102A43;
+    align-items: center;
+    width: 150px;
+    height: 50px;
+    border-radius: 6px;
+    font-size: 15px;
+    font-weight: bold;
+    border: none;
+    margin-left: 7%;
+    margin-top: 12px;
+}
+
+#JoinButton:hover{
+    background-color: #E09612;
+}
+
+/* ----//--- "Programação" Section -///--// */
